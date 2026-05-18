@@ -10,11 +10,11 @@ using SistemaParqueaderos.Models;
 
 namespace SistemaParqueaderos.Controllers
 {
-    public class VehiculoesController : Controller
+    public class VehiculosController : Controller
     {
         private readonly AppDbContext _context;
 
-        public VehiculoesController(AppDbContext context)
+        public VehiculosController(AppDbContext context)
         {
             _context = context;
         }
